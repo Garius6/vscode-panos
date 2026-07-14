@@ -3,6 +3,10 @@
 	  "displayName": "Panos",
 	  "description": "Language support for Panos",
 	  "version": "0.0.1",
+	  "repository": {
+    "type": "git",
+    "url": "https://github.com/Garius6/vscode-panos"
+},
 	  "engines": {
 	  	  "vscode": "^1.125.0"
 	  },
