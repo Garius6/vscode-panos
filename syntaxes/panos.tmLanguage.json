@@ -1,0 +1,30 @@
+{
+    "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+    "name": "Panos",
+    "patterns": [
+        { "include": "#keywords" },
+        { "include": "#strings" },
+		{ "include": "#comments" }
+    ],
+    "repository": {
+        "keywords": {
+            "patterns": [{
+                "name": "keyword.control.panos",
+                "match": "\\b(если|иначе|пока|возврат|функ|пер|конец|тогда|цикл|импорт|в|для|тип|структура|интерфейс|перечисление|реализация)\\b"
+            }]
+        },
+		"comments": {
+ 		   "name": "comment.line.double-slash.panos",
+    		"match": "//.*"
+		},
+        "strings": {
+            "name": "string.quoted.double.panos",
+            "begin": "\"",
+            "end": "\"",
+            "patterns": [
+                { "name": "constant.character.escape.panos", "match": "\\\\." }
+            ]
+        }
+    },
+    "scopeName": "source.panos"
+}

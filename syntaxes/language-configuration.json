@@ -1,0 +1,16 @@
+{
+    "comments": {
+        "lineComment": "//",
+    },
+    "brackets": [
+        ["[", "]"],
+        ["(", ")"]
+    ],
+    "autoClosingPairs": [
+        { "open": "цикл", "close": "конец" },
+        { "open": "тогда", "close": "конец" },
+		{ "open": "[", "close": "]" },
+        { "open": "(", "close": ")" },
+        { "open": "\"", "close": "\"" }
+    ]
+}
